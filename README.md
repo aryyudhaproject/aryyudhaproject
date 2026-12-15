@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ary Yudha Nugroho</h1>
-<h3 align="center">Fullstack Web Developer | Mobile App Developer | ERP Specialist | Software Engineer</h3>
+<h3 align="center">Fullstack Web Developer | Odoo Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Fullstack+Web+Developer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+PHP+%7C+Laravel;MySQL+%7C+PostgreSQL+%7C+MongoDB;Always+Building+Something+Real&center=true&width=500&height=45" />
